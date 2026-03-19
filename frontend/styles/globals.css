@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+  }
+
+  body {
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,
+      'Apple Color Emoji', 'Segoe UI Emoji';
+    @apply text-gray-900 antialiased;
+  }
+
+  ::selection {
+    background: rgba(244, 114, 182, 0.25);
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white/80 backdrop-blur rounded-2xl border border-black/5 shadow-sm;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-3 py-2 text-sm font-medium transition
+      border border-transparent;
+  }
+  .btn:focus-visible {
+    @apply outline-none ring-2 ring-pink-300 ring-offset-2 ring-offset-white;
+  }
+
+  .btn-primary {
+    @apply bg-pink-500 text-white shadow-sm hover:bg-pink-600 active:bg-pink-700;
+  }
+
+  .btn-ghost {
+    @apply bg-transparent text-gray-700 hover:bg-black/5 active:bg-black/10 border border-black/5;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-black/10 bg-white px-3 py-2 text-sm shadow-sm
+      placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-pink-300;
+  }
+
+  .label {
+    @apply block text-sm font-medium text-gray-700;
+  }
+
+  .hint {
+    @apply text-xs text-gray-500;
+  }
+
+  .alert {
+    @apply rounded-xl border px-3 py-2 text-sm;
+  }
+  .alert-error {
+    @apply border-red-200 bg-red-50 text-red-700;
+  }
+  .alert-info {
+    @apply border-blue-200 bg-blue-50 text-blue-700;
+  }
+}

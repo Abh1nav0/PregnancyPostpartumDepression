@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+scikit-learn
+numpy
+textblob
+python-multipart
+opencv-python-headless
+requests
